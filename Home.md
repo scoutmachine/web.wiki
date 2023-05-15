@@ -20,12 +20,18 @@ like to help us keep Scout Machine running, you can donate through
 [Buy Me a Coffee](https://www.buymeacoffee.com/scoutmachine). All donations will go towards keeping Scout Machine
 running and improving Scout Machine.
 
+## Development & Setup
+The [simple development page](https://github.com/gryphonmachine/machine/wiki/Simple-Development) will help you get 
+started with the basics to setup a local instance for testing, development, or contribution. For more advanced users 
+looking to host Scout Machine with all of its features for either advanced development & contribution or for personal 
+hosting see the [getting started with advanced development page](https://github.com/gryphonmachine/machine/wiki/Getting-Started-with-Advanced-Development)
+
 ## Requesting Features & Reporting Bugs
 
 ### Requesting Features
 
 To request a new feature either [create a feature request](https://github.com/gryphonmachine/machine/issues/new/choose)
-or join the [Scout Machine discord](https://discord.com/invite/yYtc8gpsXK) and request the feature in the
+or join the [Scout Machine disc# ord](https://discord.com/invite/yYtc8gpsXK) and request the feature in the
 #feature-requests channel.
 
 ### Reporting Bugs
