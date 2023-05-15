@@ -1,4 +1,4 @@
-# How To Contribute
+# Project Setup
 
 ## 1: Fork the repository
 
@@ -58,15 +58,3 @@ GITHUB_CLIENT_SECRET=
 
 Run `yarn install` to install the development tools and dependencies. Then run `yarn dev` to launch the development
 instance. The development instance will be available at [localhost:3000](http://localhost:3000/).
-
-## 5: Make Changes & PR
-
-Once you have made your changes, commit them to your fork and create a pull request to the main repository. Your changes
-will be reviewed and merged into the main repository if they are approved. If you have any questions the
-[Scout Machine discord](https://discord.com/invite/yYtc8gpsXK) is available and members of the development team will be
-available.
-
-## 6: Advanced Development
-
-For setup of the full local instance and more development information, see the
-[Advanced Development](docs/advanced-development.md) guide.
