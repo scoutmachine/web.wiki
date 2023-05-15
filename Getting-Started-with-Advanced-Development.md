@@ -87,7 +87,7 @@ postgres://username:password@host:port/database
 ## 2: GitHub Actions
 
 GitHub Actions are used to automate the build and deployment process. The GitHub Actions are located in the
-[.github/workflows](.github/workflows) directory. The GitHub Actions are configured to run on every push to the main
+".github/workflows" directory. The GitHub Actions are configured to run on every push to the main
 branch. The GitHub Actions are configured to run the following jobs:
 
 - Linting the code for formatting issues including Markdown files
