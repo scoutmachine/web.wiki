@@ -1,0 +1,3 @@
+- [Home](https://github.com/gryphonmachine/machine/wiki)
+- [Simple Development](https://github.com/gryphonmachine/machine/wiki/Simple-Development)
+- [Advanced Development](https://github.com/gryphonmachine/machine/wiki/Getting-Started-with-Advanced-Development)
