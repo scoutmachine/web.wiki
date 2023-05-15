@@ -11,7 +11,8 @@ help develop or recommend new features.
 ### Help To Develop Scout Machine
 
 If you have features you want to add or bugs you want to fix, contributors are always welcomed and supported. To help
-develop Scout Machine see [contributing](./CONTRIBUTING.md) section for more information on how to get started.
+develop Scout Machine get started with the [simple development](https://github.com/gryphonmachine/machine/wiki/Simple-Development) 
+page for more information on how to get started.
 
 #### Help Us Keep Scout Machine Running & Free
 
