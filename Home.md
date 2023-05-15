@@ -11,7 +11,7 @@ help develop or recommend new features.
 ### Help To Develop Scout Machine
 
 If you have features you want to add or bugs you want to fix, contributors are always welcomed and supported. To help
-develop Scout Machine get started with the [simple development](https://github.com/gryphonmachine/machine/wiki/Simple-Development) 
+develop Scout Machine get started with the [simple development](./Simple-Development) 
 page for more information on how to get started.
 
 #### Help Us Keep Scout Machine Running & Free
@@ -22,20 +22,20 @@ like to help us keep Scout Machine running, you can donate through
 running and improving Scout Machine.
 
 ## Development & Setup
-The [simple development page](https://github.com/gryphonmachine/machine/wiki/Simple-Development) will help you get 
+The [simple development page](./Simple-Development) will help you get 
 started with the basics to setup a local instance for testing, development, or contribution. For more advanced users 
 looking to host Scout Machine with all of its features for either advanced development & contribution or for personal 
-hosting see the [getting started with advanced development page](https://github.com/gryphonmachine/machine/wiki/Getting-Started-with-Advanced-Development)
+hosting see the [getting started with advanced development page](./Getting-Started-with-Advanced-Development)
 
 ## Requesting Features & Reporting Bugs
 
 ### Requesting Features
 
-To request a new feature either [create a feature request](https://github.com/gryphonmachine/machine/issues/new/choose)
-or join the [Scout Machine disc# ord](https://discord.com/invite/yYtc8gpsXK) and request the feature in the
+To request a new feature either [create a feature request](../../issues/new/choose)
+or join the [Scout Machine discord](https://discord.com/invite/yYtc8gpsXK) and request the feature in the
 #feature-requests channel.
 
 ### Reporting Bugs
 
-To report a bug either [create a bug report](https://github.com/gryphonmachine/machine/issues/new/choose) or join the
+To report a bug either [create a bug report](../../issues/new/choose) or join the
 [Scout Machine discord](https://discord.com/invite/yYtc8gpsXK) and report the bug in the #bug-reports channel.
